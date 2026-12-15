@@ -219,6 +219,12 @@ const LOCATIONS_DATA = [
         "name": "امازون اسكندرية-جليم",
         "area": "اسكندرية-جليم",
         "map": "https://maps.app.goo.gl/2xYTkbCweFob6UjC6"
+      },
+      {
+        "code": "QCF3",
+        "name": "امازون روض الفرج",
+        "area": "Rod El Farag",
+        "map": "https://www.google.com/maps?q=30.08361,31.24207"
       }
     ]
   },
@@ -1088,7 +1094,7 @@ const LOCATIONS_DATA = [
         "code": "16-004",
         "name": "وكالة المنصورة السويس",
         "area": "",
-        "map": "https://share.google/pF7KOwnWYcbLFFvZJ"
+        "map": "https://maps.app.goo.gl/mNELdDf9xHUE4jMC7"
       },
       {
         "code": "16-005",
